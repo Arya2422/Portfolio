@@ -32,7 +32,7 @@ const Hero = () => {
               animate="visible"
               className=" bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-3xl tracking-tight text-transparent"
             >
-              Software Developer
+            Software Engineer
             </motion.span>
             <motion.p
               variants={container(0.4)}
@@ -52,7 +52,7 @@ const Hero = () => {
               animate={{ x: 0, opacity: 1 }}
               transition={{ duration: 0.5, delay: 0.4 }}
               src={profilePic}
-              alt="Aniruddha Kajave"
+              alt="Arya Vinayak Sali"
             />
           </div>
         </div>
